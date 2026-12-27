@@ -33,9 +33,8 @@ jobs:
         with:
           anthropic_api_key: ${{ secrets.OPENROUTER_API_KEY }}
         env:
-          ANTHROPIC_BASE_URL: https://openrouter.ai/api
+          ANTHROPIC_BASE_URL: https://openrouter.ai
           ANTHROPIC_AUTH_TOKEN: ${{ secrets.OPENROUTER_API_KEY }}
-          ANTHROPIC_API_KEY: ""
           ANTHROPIC_MODEL: openrouter/free
           ANTHROPIC_DEFAULT_SONNET_MODEL: openrouter/free
           ANTHROPIC_DEFAULT_HAIKU_MODEL: openrouter/free
