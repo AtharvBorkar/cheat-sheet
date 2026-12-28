@@ -1,5 +1,5 @@
 ---
-name: doc-summarizer
+name: cheat-sheet
 description: Reads a PDF, research paper, or technical document and outputs a structured 1-page cheat sheet with metadata, key takeaways, a Mermaid diagram, glossary, and action items. Use when the user asks to summarize, digest, analyze, or create a cheat sheet from a PDF, paper, spec, or technical doc.
 ---
 
