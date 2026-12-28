@@ -8,3 +8,4 @@ meowwww
 - The output includes key takeaways, mind-map-style visual summaries, and actionable next steps.
 - Use the generated cheat sheets as quick-reference study aids or onboarding materials.
 moeww moewww 
+
