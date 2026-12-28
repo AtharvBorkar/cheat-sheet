@@ -134,4 +134,4 @@ To verify you're in toon mode:
    - [x] No soft shadows
    - [x] No gradient lighting
    - [x] Rim light enabled (optional)
-   - [x] No skin pores or subsurface scattering
+   - [x] No skin pores or subsurface scatteringg
