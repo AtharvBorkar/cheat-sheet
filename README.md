@@ -39,11 +39,46 @@ Every generated cheat sheet follows a scannable 1-page layout defined in [SKILL.
 6. **Action Items / Study Checklist** — Concrete steps to apply, review, or practice
 7. **Caveats & Open Questions** — Stated limitations, risks, or unresolved questions
 
+## Installation
+
+### Option 1: Claude Code (Global — all projects)
+
+**macOS / Linux:**
+
+```bash
+git clone https://github.com/AtharvBorkar/cheat-sheet.git ~/.claude/skills/cheat-sheet
+```
+
+**Windows (PowerShell):**
+
+```powershell
+git clone https://github.com/AtharvBorkar/cheat-sheet.git "$HOME\.claude\skills\cheat-sheet"
+```
+
+If a Claude Code session is already open, run `/reload-skills` to pick up the new skill.
+
+### Option 2: Claude Code (Project-local)
+
+Run inside your target project directory to scope the skill to that repo only:
+
+```bash
+mkdir -p .claude/skills
+git clone https://github.com/AtharvBorkar/cheat-sheet.git .claude/skills/cheat-sheet
+```
+
+### Option 3: Claude.ai (Web / Desktop)
+
+1. Clone or download this repository as a ZIP containing the `cheat-sheet/` folder (make sure `cheat-sheet/` itself is the root of the archive, with `SKILL.md` inside it — not loose files at the ZIP root).
+2. In Claude.ai, open **Settings → Capabilities** and make sure **Code Execution and File Creation** and **Skills** are enabled.
+3. Under **Skills** (or **Customize → Skills**), upload the `.zip` file and toggle `cheat-sheet` **ON**.
+
+> **Note:** To keep your local copy up to date later, run `git pull` inside the cloned `cheat-sheet` directory.
+
 ## Usage
 
 ### Using the Skill
 
-Load [SKILL.md](SKILL.md) as a Claude skill and provide a PDF, research paper, textbook chapter, or technical document, for example:
+Invoke the skill in Claude (or type `/cheat-sheet` in Claude Code) and provide a PDF, research paper, textbook chapter, or technical document, for example:
 
 - *"Create a cheat sheet from `chapter4_scheduling.pdf`."*
 - *"Summarize this RFC into a 1-page cheat sheet with an architecture diagram."*
