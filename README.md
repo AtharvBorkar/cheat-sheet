@@ -121,8 +121,7 @@ flowchart LR
 
 To improve the skill instructions or output format, edit [SKILL.md](SKILL.md) and update [examples/sample_cheatsheet.md](examples/sample_cheatsheet.md) if the expected output structure changes.
            
-Claude AI skill that converts PDFs and technical docs into 1-page cheat sheets with mind-maps and action items.
-meowwww
+Claude AI skill that converts PDFs and technical docs into 1 page cheat sheets with mind-maps and action items.
 
 ## Usage
 
